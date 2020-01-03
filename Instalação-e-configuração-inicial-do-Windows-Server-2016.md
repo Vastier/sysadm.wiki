@@ -22,3 +22,10 @@ Xbox Live Game Save
 Scheduled tasks:
 \Microsoft\XblGameSave\XblGameSaveTask
 \Microsoft\XblGameSave\XblGameSaveTaskLogon"
+
+
+### If you want to know more about this:
+
+[Guidelines for disabling System Services in Windows Server](https://github.com/MicrosoftDocs/windowsserverdocs/blob/master/WindowsServerDocs/security/windows-services/security-guidelines-for-disabling-system-services-in-windows-server.md)
+
+[Guidance on disabling system services on Windows Server 2016 with Desktop Experience](https://docs.microsoft.com/en-us/windows-server/security/windows-services/security-guidelines-for-disabling-system-services-in-windows-server#)
