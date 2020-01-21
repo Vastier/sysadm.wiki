@@ -25,6 +25,8 @@ WDS: No Server Manager vá em **Manage** no canto superior direito, em seguida e
 Fontes:
 
 https://www.petri.com/deploy-windows-10-using-mdt-wds-part-1-create-mdt-deployment-share
+https://www.petri.com/deploy-windows-10-using-mdt-wds-part-2-install-wds-boot-pxe-client
+https://www.petri.com/deploy-windows-10-using-mdt-wds-part-3-deploy-windows-10-pxe-enabled-boot-client
 
 https://docs.microsoft.com/en-us/configmgr/mdt/
 
