@@ -17,12 +17,19 @@ O serviço é usado pelo OneDrive e pela Conta da Microsoft para syncar.
 
 ### Desabilitar os serviços Xbox Live.
 "Microsoft recommends that customers disable the following services and their respective scheduled tasks on Windows Server 2016 with Desktop Experience:
+
 Services:
+
 Xbox Live Auth Manager
+
 Xbox Live Game Save
+
 Scheduled tasks:
+
 \Microsoft\XblGameSave\XblGameSaveTask
+
 \Microsoft\XblGameSave\XblGameSaveTaskLogon"
+
 
 
 ### If you want to know more about this:
