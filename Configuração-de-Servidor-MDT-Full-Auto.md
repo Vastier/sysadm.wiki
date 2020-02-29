@@ -1,4 +1,5 @@
 Primeiramente instale o Windows Server e faça a configuração inicial e atualize o servidor via Windows update.
+[(Nesse Link.)](https://github.com/Vastier/sysadm/wiki/Instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-inicial-do-Windows-Server-2016)
 
 O Windows server vem em inglês logo todos os comandos estarão em inglês.
 
@@ -12,7 +13,7 @@ ADK: Entre em [Download Windows ADK](https://docs.microsoft.com/pt-br/windows-ha
 
 ![Install Windows ADK on the MDT server (Image Credit: Russell Smith)](https://www.petri.com/wp-content/uploads/sites/3/2016/11/Figure1-6.png)
 
-WDS: No Server Manager vá em **Manage** no canto superior direito, em seguida em **Add Roles and Features**,  **Next**, **Role-based or feature-based installation**
+WDS: No Server Manager vá em **Manage** no canto superior direito, em seguida em **Add Roles and Features**,  **Next**, **Role-based or feature-based installation**, **Selecione o Windows Deployment Services**
 
 
 
